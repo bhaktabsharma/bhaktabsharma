@@ -149,6 +149,46 @@
 #  bhakta.py  —  Who is Bhakta B. Sharma?
 # ════════════════════════════════════════════════════════
 
+class BhaktaSharma:
+
+    def __init__(self):
+        self.name        = "Bhakta B. Sharma"
+        self.username    = "beingbhaktsharmaaaaaa3"
+        self.role        = "Cybersecurity Student"
+        self.location    = "India 🇮🇳"
+        self.learning    = [
+            "🌐 Network Penetration Testing",
+            "🔬 Malware Analysis & Reverse Engineering",
+            "🔍 Digital Forensics Investigation",
+            "🕸️  Web App Security (OWASP Top 10)",
+            "🏴 CTF Competitions",
+            "🔐 Cryptography Fundamentals",
+        ]
+        self.tools       = ["Kali Linux", "Nmap", "Wireshark",
+                            "Burp Suite", "Metasploit", "Autopsy",
+                            "Volatility", "Hashcat", "SQLMap"]
+        self.languages   = ["Python 🐍", "Bash ⚡", "PowerShell 🔵"]
+        self.cert_goals  = ["CompTIA Security+", "CEH", "OSCP 🏆"]
+        self.hobbies     = ["CTF Challenges 🏁", "Bug Bounty 🐛",
+                            "OSINT Research 🔭", "Security Research 📄"]
+
+    def current_mission(self) -> str:
+        return "Break things legally. Learn deeply. Defend powerfully. 🛡️"
+
+    def life_philosophy(self) -> str:
+        return "The quieter you become, the more you are able to hear. — Kali Linux motto"
+
+    def fun_fact(self) -> str:
+        return "I spent 6 hours on a CTF challenge once. Learned more than a week of classes."
+
+
+if __name__ == "__main__":
+    me = BhaktaSharma()
+    print(f"[*] Initializing {me.name}...")
+    print(f"[+] Mission : {me.current_mission()}")
+    print(f"[+] Motto   : {me.life_philosophy()}")
+    print(f"[!] Fact    : {me.fun_fact()}")
+```
 
 ---
 
