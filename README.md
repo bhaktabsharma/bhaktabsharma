@@ -6,7 +6,7 @@
 
 </div>
 
----
+--------------------------------------------
 
 ## 👤 Who Am I
 
@@ -14,7 +14,7 @@ Hey, I'm **Bhakta B. Sharma** — a self-taught cybersecurity student from India
 
 > *"The quieter you become, the more you are able to hear."* — Kali Linux
 
----
+----------------------------------
 
 ## 🎯 Career Path
 
@@ -31,7 +31,7 @@ Hey, I'm **Bhakta B. Sharma** — a self-taught cybersecurity student from India
 - 🟠 `CEH — Certified Ethical Hacker`
 - 🔴 `OSCP` *(the dream)*
 
----
+---------------------------------
 
 ## 🔥 Activities
 
@@ -44,7 +44,7 @@ Following structured paths in ethical hacking, network security and digital fore
 **🛠️ Personal Projects**
 Building small security tools and scripts in Python & Bash, setting up home lab environments, and documenting findings.
 
----
+--------------------------------
 
 ## 📊 GitHub Stats
 
@@ -55,7 +55,7 @@ Building small security tools and scripts in Python & Bash, setting up home lab 
 
 </div>
 
----
+------------------------------
 
 ## 🌐 Find Me Online
 
