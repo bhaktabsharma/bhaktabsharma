@@ -34,13 +34,17 @@ Building security tools and scripts in Python & Bash, setting up home lab enviro
 
 ---
 
-## Find Me Online
+## 🌐 Find Me Online
 
-- [LinkedIn](https://linkedin.com/in/bhakta-sharma-5ba2a0391)
-- [Facebook](https://facebook.com/bhaktasharmaa)
-- [Instagram](https://instagram.com/beingbhaktaaaaaa)
-- [TryHackMe](https://tryhackme.com/p/beingbhaktaaaaaa3)
-- [Portfolio](https://beingbhaktsharmaaaaaa3.github.io/Portfolio/)
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bhakta-sharma-5ba2a0391)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/bhaktasharmaa)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/beingbhaktaaaaaa)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/beingbhaktaaaaaa3)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00FF41?style=for-the-badge&logo=firefox&logoColor=black)](https://beingbhaktsharmaaaaaa3.github.io/Portfolio/)
+
+</div>
 
 ---
 
