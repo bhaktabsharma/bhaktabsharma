@@ -1,51 +1,41 @@
-# Bhakta B. Sharma
+# Hi, I'm Bhakta Sharma 👋
 
-## Who Am I
+I'm an aspiring penetration tester and cybersecurity researcher studying **Computer Science and Engineering**. I build hands-on projects and learning labs around web application security, reconnaissance, and digital forensics, and document what I learn along the way.
 
-Hey, I'm **Bhakta B. Sharma** — a self-taught cybersecurity student from India with a passion for ethical hacking and penetration testing. I'm working toward becoming a **Certified Ethical Hacker (CEH)**.
+🌐 **Portfolio:** [bhaktabsharma.github.io/Portfolio](https://bhaktabsharma.github.io/Portfolio/) · 📄 [Resume](https://bhaktabsharma.github.io/Portfolio/resume.html)
 
----
+## What I'm working on
 
-## Career Path
+- Building practical, authorized web security labs and tools
+- Exploring reconnaissance, vulnerability research, and digital forensics
+- Learning through hands-on practice, CTFs, and security learning paths
 
-- 🎓 **Role:** Cybersecurity Student
-- 🔧 **Approach:** Self-taught via labs, CTFs & real-world practice
-- 🏆 **Goals:** CEH + Penetration Testing
-- 📍 **Current Focus:** Building foundations and solving challenges daily
+## Featured projects
 
-**Certifications in Progress:**
-- CompTIA Security+
-- eJPT — Junior Penetration Tester
-- CEH — Certified Ethical Hacker
-- OSCP *(the dream)*
+| Project | What it is |
+| --- | --- |
+| [Bug Bounty Recon Engine](https://github.com/bhaktabsharma/BugBounty-Recon-Engine) | Bash-based reconnaissance pipeline for authorized security testing |
+| [ReconForge](https://github.com/bhaktabsharma/ReconForge) | Modular reconnaissance and enumeration framework with HTML reports |
+| [SQL Injection Lab](https://github.com/bhaktabsharma/SQL-INJECTION-LAB) | Practice environment for learning SQL injection concepts |
+| [Faultline Web Security Labs](https://github.com/bhaktabsharma/Faultline-Web-Security-Labs) | Locally hosted web security practice applications |
+| [AuthzLab](https://github.com/bhaktabsharma/AuthzLab-Authorization-Labs) | Authorization testing scenarios, including IDOR and BOLA |
+| [ReconQL](https://github.com/bhaktabsharma/ReconQL-Passive-Recon-Console) | Browser-based passive reconnaissance query console |
 
----
+See the [portfolio](https://bhaktabsharma.github.io/Portfolio/) for more projects, writeups, learning notes, and background.
 
-## Activities
+## Skills & interests
 
-**🏴 CTF Challenges & Labs**
-Actively solving challenges on TryHackMe, HackTheBox, and PicoCTF.
+`Web Application Security` · `Reconnaissance` · `Python` · `Bash` · `JavaScript` · `Digital Forensics` · `CTFs`
 
-**📚 Learning & Certifications**
-Following structured paths in ethical hacking, network security, and digital forensics.
+## Find me online
 
-**🛠️ Personal Projects**
-Building security tools and scripts in Python & Bash, setting up home lab environments.
-
----
-
-## 🌐 Find Me Online
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bhakta-sharma-5ba2a0391)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/bhaktasharmaa)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/beingbhaktaaaaaa)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/beingbhaktaaaaaa3)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00FF41?style=for-the-badge&logo=firefox&logoColor=black)](https://beingbhaktsharmaaaaaa3.github.io/Portfolio/)
-
-</div>
+- 🌐 Portfolio: [bhaktabsharma.github.io/Portfolio](https://bhaktabsharma.github.io/Portfolio/)
+- 💼 LinkedIn: [linkedin.com/in/bhaktabsharma](https://www.linkedin.com/in/bhaktabsharma/)
+- 🧪 TryHackMe: [bhaktabsharma](https://tryhackme.com/p/bhaktabsharma)
+- 📸 Instagram: [@beingbhaktaaaaa](https://instagram.com/beingbhaktaaaaa)
+- 📧 Email: [bhaktabsharma@gmail.com](mailto:bhaktabsharma@gmail.com)
+- 🐙 GitHub: [@bhaktabsharma](https://github.com/bhaktabsharma)
 
 ---
 
-**Open to collaborations & CTF teams!**
+*I use security tools and techniques only in environments where I have permission.*
