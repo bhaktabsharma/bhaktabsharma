@@ -33,14 +33,17 @@ I document what I learn through hands-on practice, CTFs, and security-focused le
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-| :--- | :--- |
-| [**Bug Bounty Recon Engine**](https://github.com/bhaktabsharma/BugBounty-Recon-Engine) | Bash-powered reconnaissance pipeline for authorized security testing. |
-| [**ReconForge**](https://github.com/bhaktabsharma/ReconForge) | Modular reconnaissance and enumeration framework with HTML reporting. |
-| [**SQL Injection Lab**](https://github.com/bhaktabsharma/SQL-INJECTION-LAB) | A practical environment for learning SQL injection concepts. |
-| [**Faultline Web Security Labs**](https://github.com/bhaktabsharma/Faultline-Web-Security-Labs) | Locally hosted web security practice applications. |
-| [**AuthzLab**](https://github.com/bhaktabsharma/AuthzLab-Authorization-Labs) | Authorization testing scenarios covering IDOR and BOLA. |
-| [**ReconQL**](https://github.com/bhaktabsharma/ReconQL-Passive-Recon-Console) | Browser-based passive reconnaissance query console. |
+| Project | Description | Live / Repo |
+| :--- | :--- | :--- |
+| **Bug Bounty Arsenal** | 31 browser-based web security analysis tools (HTTP, CSP, JWT, OpenAPI, JS, reporting). | [Live](https://bhaktabsharma.github.io/BugBountyArsenal/) · [Repo](https://github.com/bhaktabsharma/BugBountyArsenal) |
+| **ReconQL** | Client-side passive reconnaissance console across 23 search-operator categories. | [Live](https://bhaktabsharma.github.io/ReconQL-Passive-Recon-Console/) · [Repo](https://github.com/bhaktabsharma/ReconQL-Passive-Recon-Console) |
+| **Crawlspace** | Attack-surface candidate discovery, checklists, and live-scoped dork queries. | [Live](https://bhaktabsharma.github.io/Crawlspace-Attack-Surface/) · [Repo](https://github.com/bhaktabsharma/Crawlspace-Attack-Surface) |
+| **HashHunter** | Local-first hash analysis, password security, and cryptography workbench. | [Live](https://bhaktabsharma.github.io/HashHunter/) · [Repo](https://github.com/bhaktabsharma/HashHunter) |
+| **PayloadsArsenal** | Offline payload reference with live filtering and URL/Base64/HTML encoding. | [Live](https://bhaktabsharma.github.io/PayloadsArsenal/) · [Repo](https://github.com/bhaktabsharma/PayloadsArsenal) |
+| **CaseFile** | Static security knowledgebase with 56+ original pentesting & DFIR write-ups. | [Live](https://bhaktabsharma.github.io/CaseFile/) · [Repo](https://github.com/bhaktabsharma/CaseFile) |
+| **Faultline Web Security Labs** | 87+ locally hosted vulnerable web security labs (Docker-ready). | [Repo](https://github.com/bhaktabsharma/Faultline-Web-Security-Labs) |
+| **BugBountyMart** | Practice platform with 34 vulnerability categories and 50+ CTF challenges. | [Repo](https://github.com/bhaktabsharma/BugBountyMart) |
+| **ReconForge** | Modular reconnaissance and enumeration framework with HTML reporting. | [Repo](https://github.com/bhaktabsharma/ReconForge) |
 
 <p align="center">
   <a href="https://bhaktabsharma.github.io/Portfolio/">
